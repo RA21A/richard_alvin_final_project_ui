@@ -1,0 +1,12 @@
+Generate Allure Report =
+allure generate allure-results -o allure-report --clean
+
+Buka report Allure Report =
+allure open allure-report
+
+Run command sebelum pytest =
+$env:AE_NAME = "Budiman"
+$env:AE_EMAIL = "budiman123@gmail.com"
+$env:AE_PASSWORD = "Budiman123!"
+
+Notes = Harus pakai npx sebelum allure

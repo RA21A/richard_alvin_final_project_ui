@@ -1,7 +1,0 @@
-Generate Allure Report =
-allure generate allure-results -o allure-report --clean
-
-Buka report =
-allure open allure-report
-
-Notes = Harus pakai npx sebelu allure
